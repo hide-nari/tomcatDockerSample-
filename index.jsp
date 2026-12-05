@@ -7,7 +7,7 @@
   <title>Tittle</title>
 </head>
 <body>
-  <h1>Hello World!</h1>
+  <h1>Hello Tomcat!</h1>
   <h2><%= LocalDateTime.now() %></h2>
 </body>
 </html>
