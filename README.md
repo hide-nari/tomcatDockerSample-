@@ -9,3 +9,9 @@ docker container stop tomcat-container
 ### access
 
 - [http://localhost:8081/one/](http://localhost:8081/one/)
+
+### to use vim command
+```bash
+apt update
+apt install vim
+```
