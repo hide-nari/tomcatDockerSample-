@@ -11,7 +11,15 @@ docker container stop tomcat-container
 - [http://localhost:8081/one/](http://localhost:8081/one/)
 
 ### to use vim command
+
 ```bash
 apt update
 apt install vim
+```
+
+### snyk test
+
+```bash
+snyk code test
+snyk container test sample-tomcat:v1
 ```
