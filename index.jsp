@@ -9,5 +9,6 @@
 <body>
   <h1>Hello Tomcat!</h1>
   <h2><%= LocalDateTime.now() %></h2>
+  <h3><%= "Hostname:" + System.getenv("HOSTNAME") %></h2>
 </body>
 </html>
