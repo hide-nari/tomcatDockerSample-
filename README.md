@@ -17,9 +17,14 @@ apt update
 apt install vim
 ```
 
-### snyk test
+### snyk code test
 
 ```bash
 snyk code test
+```
+
+### snyk container test
+
+```bash
 snyk container test sample-tomcat:v1
 ```
