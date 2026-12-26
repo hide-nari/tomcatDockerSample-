@@ -12,5 +12,7 @@
   <h2><%= LocalDateTime.now() %></h2>
   <h3><%= "Hostname:" + System.getenv("HOSTNAME") %></h3>
   <h3><%= "APP_ENV:" + System.getenv().getOrDefault("APP_ENV", "none") %></h3>
+
+  <h3><%= "Hostname:" + System.getenv("HOSTNAME") %></h3>
 </body>
 </html>
